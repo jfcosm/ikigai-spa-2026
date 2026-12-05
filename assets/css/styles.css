@@ -1733,3 +1733,26 @@ button {
     flex-direction: row;
   }
 }
+
+.footer-bottom-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.footer-credit {
+  color: #ADC2B8;
+}
+
+.footer-credit-link {
+  color: var(--color-gold-light);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-credit-link:hover {
+  color: var(--color-teal-light);
+}
